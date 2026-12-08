@@ -4,14 +4,7 @@ A bilingual (**Arabic RTL / English LTR**) luxury perfume e-commerce storefront 
 
 ---
 
-## Admin Access Credentials
 
-Use these credentials to sign in to the private **Operations Manager Dashboard**:
-
-- **Admin Email:** `MaiEsraa@SHEINRX.com`
-- **Admin Password:** `Ahmed_Moustafa_99$$`
-
-> **Security Note:** Customer records, order phone numbers, and wholesale cost/profit margins are hidden from the public storefront and accessible only after signing in with the admin credentials above.
 
 ---
 
